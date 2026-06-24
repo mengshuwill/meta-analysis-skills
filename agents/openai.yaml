@@ -1,0 +1,4 @@
+interface:
+  display_name: "Meta-Analysis Skills"
+  short_description: "Plan, conduct, audit, write, and submit imaging AI diagnostic accuracy and prediction model meta-analyses"
+  default_prompt: "Use $meta-analysis-skills to design, conduct, audit, write, or revise a diagnostic accuracy or prediction model systematic review and meta-analysis for imaging AI."
